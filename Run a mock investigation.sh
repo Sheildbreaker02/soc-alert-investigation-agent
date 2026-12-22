@@ -1,0 +1,1 @@
+python src/alert_agent.py --input samples/sample_alert.json --mode mock
